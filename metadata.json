@@ -1,0 +1,6 @@
+{
+  "name": "La Bella Unisex Salon",
+  "description": "A premium luxury beauty salon website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
